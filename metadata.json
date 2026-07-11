@@ -1,0 +1,6 @@
+{
+  "name": "Amanah AI",
+  "description": "An AI-powered Islamic investment operating system featuring the flagship Recovery Intelligence™ Engine and the provider-agnostic Live Data Integration Platform to audit halal Nigerian (NGX) stocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
